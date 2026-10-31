@@ -2,8 +2,6 @@
 node_modules/
 
 # Environment variables and secrets
-.env
-.env.*
 !.env.example
 AGENTS.md
 agents.md
@@ -36,7 +34,6 @@ coverage/
 # OS and editor files
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 .vercel
-.env*
+config.bat
